@@ -132,7 +132,7 @@ DÉBUT
     AFFICHER livraison
 FIN
 
-![alt text](../captures/logigramme_livraison.png)
+![alt text](../captures/logigramme_livraison.png)s
 
 ## questions
 
