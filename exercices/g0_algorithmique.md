@@ -100,3 +100,17 @@ DÉBUT
     
     AFFICHER vente_la_plus_elevee
 FIN
+
+
+## questions
+
+la valeur pour initier la variable vente_la_plus_elevee est 0, si toutes les valeurs des ventes étaient négative alors cette variable resterait à 0
+
+Pour l'exercice 1 les briques utilisées sont une sequence et deux variables  
+pour l'exercice 2 deux variables, une boucle et une condition + une sequence 
+pour l'exercice 3  deux variables, une boucle, une condition et une séquence  
+
+# Dessiner un logigramme
+
+
+![alt text](../captures/logigramme_livraison.png)
