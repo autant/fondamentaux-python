@@ -40,9 +40,9 @@ question 3 : non, il faut alors ajouter "se proccurer du thé"
 
 | Element | contenu |  
 |---|---|
-| entrees | ventes(produit, quantite_vendue) |  
-| traitement | group by produit, order by quantité_vendue |  
-| sortie | produit_le_plus_vendu |
+| entrees | ventes(produit, quantite_vendue), produit_le_plus_vendu |  
+| traitement | group by produit, order by quantité_vendue,  |  
+| sortie | afficher produit_le_plus_vendu |
 
 
 ## 3
@@ -51,10 +51,52 @@ question 3 : non, il faut alors ajouter "se proccurer du thé"
 | Element | contenu |  
 |---|---|
 | entrees | ca_magasin, objectif_magasin |  
-| traitement | if ca_magasin >= objectif_magasin alors afficher « Objectif atteint », sinon afficher « Objectif non atteint » |  
+| traitement | if ca_magasin >= objectif_magasin alors affcher « Objectif atteint », sinon afficher « Objectif non atteint » |  
 | sortie | statut : « Objectif atteint » ou « Objectif non atteint » |  
 
 
 ## question
 
-Ce qui pourrait poser problème dans le cas 2 c'est d'obtenir les données de vente uniquement de la semaine si les dates ne font pas partie des données enregistrées.
+# Écrire vos premiers pseudo-codes
+
+## 1
+
+
+DÉBUT
+    LIRE prix_ht
+    LIRE tva
+
+    prix_ttc <- prix_ht + prix_ht * tva
+
+    AFFICHER prix_ttc
+FIN
+
+## 2
+
+DÉBUT
+    ventes_sup_20 <- 0
+    ventes(num_vente, montant)
+
+    POUR chaque vente dans ventes
+        SI vente.montant > 20
+            ventes_sup_20 <-  ventes_sup_20 + 1
+        FIN SI
+    FIN POUR
+
+    afficher ventes_sup_20
+FIN
+
+## 3
+
+DÉBUT
+    ventes(num_vente, montant)
+    vente_la_plus_elevee <- vente[0]
+
+    POUR chaque vente dans ventes
+        SI vente.montant > vente_la_plus_elevee.montant
+            vente_la_plus_elevee <- vente
+        FIN SI
+    FIN POUR
+    
+    AFFICHER vente_la_plus_elevee.num_vente
+FIN
