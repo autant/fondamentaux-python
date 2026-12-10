@@ -132,7 +132,7 @@ DÉBUT
     AFFICHER livraison
 FIN
 
-![alt text](../captures/logigramme_livraison.png)s
+![alt text](../captures/logigramme_livraison.png)
 
 ## questions
 
@@ -143,12 +143,26 @@ FIN
 
 # Vérifier un algorithme avec un tableau de suivi
 
-| étapes | q | somme |
-|---|---|---|
-| init | 0 | 0 |
-| tour 1 | 5 | 5 |
-| tour 2 | 0 | 5 |
-| tour 3 | 12 | 17 |
-| tour 4 | 3 | 20 |
-| tour 5 | 0 | 20 |
-| tour 6 | 7 | 27 |
+| étapes | q | compteur | somme |
+|---|---|---|---|
+| init | 0 | 0 | 0 |
+| tour 1 | 5 | 1 | 5 |
+| tour 2 | 0 | 1 | 5 |
+| tour 3 | 12 | 2 | 17 |
+| tour 4 | 3 | 3 | 20 |
+| tour 5 | 0 | 3 | 20 |
+| tour 6 | 7 | 4 | 27 |
+
+
+la valeur affiché sera "4 / 27"
+
+cet algorithme calcul le nombre de ventes effectives et la quantité totale des ventes.
+
+
+# validation
+
+1/ oui  
+2/ noon, dans un losange  
+3/ oui
+4/ faux  
+
