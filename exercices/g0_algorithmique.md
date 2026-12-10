@@ -1,14 +1,14 @@
-prendre une bouilloire
-mettre de l'eau dans la bouilloire
-allumer la bouilloire
-prendre une tasse
-prendre un sachet de thé
-mettre le sachet de thé dans la tasse
-quand l'eau est chaude eteindre la bouilloire
-verser l'eau chaude dans la tasse
-quand la tasse est remplie aux 4/5 arreter de verser l'eau
-attendre 3mn que le thé soit infusé
-retirer le sachet de thé de la tasse
-(option) mettre un peu de sucre
-(option) mettre un peu de lait
-votre thé est prêt
+1/ prendre une bouilloire
+2/ mettre de l'eau dans la bouilloire
+3/ allumer la bouilloire
+4/ prendre une tasse
+5/ prendre un sachet de thé
+6/ mettre le sachet de thé dans la tasse
+7/ quand l'eau est chaude eteindre la bouilloire
+8/ verser l'eau chaude dans la tasse
+9/ quand la tasse est remplie aux 4/5 arreter de verser l'eau
+10/ attendre 3mn que le thé soit infusé
+11/ retirer le sachet de thé de la tasse
+12/ (option) mettre un peu de sucre
+13/ (option) mettre un peu de lait
+14/ votre thé est prêt
