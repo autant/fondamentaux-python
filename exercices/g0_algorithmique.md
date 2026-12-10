@@ -75,10 +75,10 @@ FIN
 
 DÉBUT
     ventes_sup_20 <- 0
-    ventes(num_vente, montant)
+    ventes
 
     POUR chaque vente dans ventes
-        SI vente.montant > 20
+        SI vente >= 20 ALORS
             ventes_sup_20 <-  ventes_sup_20 + 1
         FIN SI
     FIN POUR
@@ -89,14 +89,14 @@ FIN
 ## 3
 
 DÉBUT
-    ventes(num_vente, montant)
-    vente_la_plus_elevee <- vente[0]
+    ventes : liste des montants
+    vente_la_plus_elevee <- 0
 
     POUR chaque vente dans ventes
-        SI vente.montant > vente_la_plus_elevee.montant
+        SI vente >= vente_la_plus_elevee ALORS
             vente_la_plus_elevee <- vente
         FIN SI
     FIN POUR
     
-    AFFICHER vente_la_plus_elevee.num_vente
+    AFFICHER vente_la_plus_elevee
 FIN
