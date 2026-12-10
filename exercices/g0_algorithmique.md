@@ -57,6 +57,10 @@ question 3 : non, il faut alors ajouter "se proccurer du thé"
 
 ## question
 
+dans le cas numero 2 la date sera aussi une donnée importante puisque l'on souhaite faire ressortir les meilleures ventes de la semained
+
+
+
 # Écrire vos premiers pseudo-codes
 
 ## 1
@@ -112,5 +116,39 @@ pour l'exercice 3  deux variables, une boucle, une condition et une séquence
 
 # Dessiner un logigramme
 
+DÉBUT
+    LIRE montant_facture
+
+    SI montant_facture >= 60
+        livraison = 0
+    SINON 
+        SI ville = clermont-fd
+            livraison = 3
+        SINON 
+            livraison = 6.50
+        FIN SI
+    FIN SI
+
+    AFFICHER livraison
+FIN
 
 ![alt text](../captures/logigramme_livraison.png)
+
+## questions
+
+1/ il y a deux losanges dans mon logigramme, l'une concerne le montant de la commande (>=60) et le nom de la ville (=clermont-fd)  
+2/ 75€ à riom : livraison = 0, 40€ à clermont : livraison = 3, 40€ à Issoire : livraison = 6.50, soit si l'on veut le montant de la facture 75, 43 et 46.50  
+3/ si le nom de la ville n'est pas écrit exactement comme dans la variable alors la livraison sera 6.50. C'est un problème de données.
+
+
+# Vérifier un algorithme avec un tableau de suivi
+
+| étapes | q | somme |
+|---|---|---|
+| init | 0 | 0 |
+| tour 1 | 5 | 5 |
+| tour 2 | 0 | 5 |
+| tour 3 | 12 | 17 |
+| tour 4 | 3 | 20 |
+| tour 5 | 0 | 20 |
+| tour 6 | 7 | 27 |
