@@ -79,7 +79,6 @@ FIN
 
 DÉBUT
     ventes_sup_20 <- 0
-    ventes
 
     POUR chaque vente dans ventes
         SI vente >= 20 ALORS
@@ -160,9 +159,61 @@ cet algorithme calcul le nombre de ventes effectives et la quantité totale des 
 
 
 # validation
-
+## A
 1/ oui  
 2/ noon, dans un losange  
 3/ oui
 4/ faux  
 
+## B
+
+DEBUT
+
+    LIRE ventes(montant)
+    LIRE objectif_magasin
+
+    ca <- 0
+    nbre_vente <- 0
+
+    POUR vente DANS ventes
+        ca <- ca + vente.montant
+        nbre_vente <- nbre_vente + 1
+    FIN POUR
+
+    SI ca >= objectif_magasin
+        AFFICHER "objectif atteint"
+    SINON
+        x <- objectif_magasin - ca
+        AFFICHER "objectif non atteint, il manque ", x, "€"
+    FIN SI
+
+FIN
+
+
+
+## logigramme
+
+
+![alt text](../captures/logigramme_magasin.png)
+
+
+| tour | montant | ca | nbre_vente |
+|---|---|---|---|
+| init | 0 | 0 | 0 |
+| 1 | 45 | 45 | 1 |
+| 2 | 120 | 165 | 2 |
+| 3 | 30 | 195 | 3 |
+| 4 | 80 | 275 | 4 |
+
+
+300 - 275 = 25
+
+objectif non atteint, il manque 25 €
+
+| Je sais... | 0 à 3 |
+|---|---|
+| identifier entrées, traitement et sorties | 2 |
+| écrire un pseudo-code avec une condition | 2 |
+| écrire un pseudo-code avec une boucle | 2 |
+| dessiner un logigramme | 2 |
+| faire la trace d'un algorithme | 3 |
