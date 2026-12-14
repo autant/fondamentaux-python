@@ -31,7 +31,79 @@ rayon.pop()
 print(rayon)
 
 print(rayon.index("Carottes bio"))
+
 if "Kiwi" in rayon:
     rayon.remove("Kiwi")
 else:
     print("Kiwi n'est pas dans le rayon.")
+
+
+# application 4
+
+montants = [19.2, 4.2, 59.4, 33.6, 23.2, 7.5]
+montants_trié = sorted(montants)
+print(montants_trié)
+print(montants)
+montants.sort(reverse=True)
+print(montants)
+print(f"les 3 plus gros montants sont {montants[-3:]}")
+if 23.2 in montants:
+    print(montants.index(23.2))
+else:
+    print("il n'y à pas cette valeur")
+
+
+# application 5
+
+quantites = [4, 2, 5, 2, 6, 2, 8, 1]
+
+nombre_ventes = len(quantites)
+quantite_totale = sum(quantite)
+moyenne = quantite_totale / nombre_ventes
+quantite_min = min(quantite)
+quantite_max = max(quantite)
+
+print(f"il y a eu {nombre_ventes} ventes soit un total de {quantite_totale:.2f} articles, le minimum etant {quantite_min} et le maximum {quantite_max}")
+quantites.sort()
+print(quantites)
+quantites.index(2)
+mediane = (quantites[3] + quantites[4]) /2
+print(f"la mediane est {mediane}")
+moyenne = sum(quantites) / len(quantites)
+print(f"la moyenne est de {moyenne}")
+quantites.append(60)
+
+mediane = (quantites[3] + quantites[4]) /2
+print(f"la mediane avec 60 est {mediane}")
+moyenne = sum(quantites) / len(quantites)
+print(f"la moyenne avec 60 est de {moyenne}")
+
+# la mediane est plus parlante puisqu'elle sera moins impacté par les ventes atypiques.
+
+# application 6
+
+arrivage_lundi = ["Pommes", "Carottes"]
+arrivage_mardi = ["Miel de montagne", "Pommes"]
+arrivages = arrivage_lundi + arrivage_mardi
+print(arrivages)
+print(", ".join(arrivages))
+
+# il y a 2 fois la catégorie pommes
+
+# application 7
+
+magasin = ("Issoire", "63500", 2019)
+
+nom, code_postal, annee_d_ouverture = magasin
+print(f"le magasin {nom} {code_postal} a été ouvert en {annee_d_ouverture}.")
+# magasin[2] = 2020
+
+scores_satisfaction = (4, 5, 3, 4, 5, 4, 2)
+
+occurance_4 = scores_satisfaction.count(4)
+print(occurance_4)
+index_5 = scores_satisfaction.index(5)
+note_moyenne = sum(scores_satisfaction) / len(scores_satisfaction)
+print(f"la moyenne est {note_moyenne:.2f}")
+
+# Elle est particulièrement utile lorsqu'on veut protéger des données qui ne doivent pas changer accidentellement.
