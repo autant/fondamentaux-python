@@ -75,3 +75,46 @@ print("Après discard :", clients_distincts)
 
 # clients_distincts.remove("C99")
 # print("Après remove :", clients_distincts)
+# Le nombre de lignes représente le nombre total d'enregistrements, tandis que le nombre de valeurs distinctes représente le nombre d'éléments uniques.
+# Ces indicateurs sont souvent confondus parce qu'une même valeur peut apparaître plusieurs fois.
+
+# application 7
+
+clients_janvier = {"C05", "C07", "C12", "C33", "C41"}
+clients_fevrier = {"C07", "C12", "C50", "C61"}
+
+clients_fideles = sorted(clients_janvier & clients_fevrier)
+print(f"Les clients fidèles sont : {clients_fideles}")
+
+clients_perdus = sorted(clients_janvier - clients_fevrier)
+print(f"Les clients perdus sont : {clients_perdus}")
+
+clients_gagnes = sorted(clients_fevrier - clients_janvier)
+print(f"Les nouveaux clients sont : {clients_gagnes}")
+
+tous_clients = sorted(clients_janvier | clients_fevrier)
+print(f"la liste de tous les clients est {tous_clients}")
+
+taux_fidelisation = len(clients_fideles) / len(clients_janvier)
+print(f"le Taux de fidélisation est de {taux_fidelisation:.1%}")
+
+# Activité de fin de guide
+
+stock_riom = {"Pommes": 30, "Yaourt nature": 48, "Jus de pomme": 24, "Eau gazeuse": 60}
+prix = {"Pommes": 3.20, "Yaourt nature": 1.50, "Jus de pomme": 3.50, "Eau gazeuse": 0.90, "Miel de montagne": 9.90}
+produits_vendus_riom = ["Yaourt nature", "Jus de pomme", "Pommes", "Eau gazeuse", "Yaourt nature", "Pommes", "Jus de pomme", "Yaourt nature", "Eau gazeuse", "Pommes"]
+
+stock_riom["Miel de montagne"] = 10
+print(stock_riom)
+stock_riom["Yaourt nature"] = stock_riom["Yaourt nature"] - 5
+stock_riom["Jus de pomme"] = stock_riom["Jus de pomme"] - 8
+print(stock_riom)
+
+valeur_pommes = stock_riom["Pommes"] * prix["Pommes"]
+valeur_miel = stock_riom["Miel de montagne"] * prix["Miel de montagne"]
+print(f"Pommes : {valeur_pommes:.2f} €")
+print(f"Miel : {valeur_miel:.2f} €")
+nbre_ventes = len(produits_vendus_riom)
+produits_distincs = len(set(produits_vendus_riom))
+print(f"le nombre de ventes est de {nbre_ventes}")
+print(f"il y a {produits_distincs} produits differents")
