@@ -115,6 +115,21 @@ valeur_miel = stock_riom["Miel de montagne"] * prix["Miel de montagne"]
 print(f"Pommes : {valeur_pommes:.2f} €")
 print(f"Miel : {valeur_miel:.2f} €")
 nbre_ventes = len(produits_vendus_riom)
-produits_distincs = len(set(produits_vendus_riom))
+produits_distincts = set(produits_vendus_riom)
 print(f"le nombre de ventes est de {nbre_ventes}")
-print(f"il y a {produits_distincs} produits differents")
+print(f"il y a {produits_distincts} produits differents")
+catalogue = set(prix.keys())
+produits_jamais_vendus = catalogue - produits_distincts
+produits_en_stock_et_vendus = set(stock_riom.keys()) & produits_distincts
+print("Jamais vendus :", sorted(produits_jamais_vendus))
+print("En stock et vendus :", sorted(produits_en_stock_et_vendus))
+
+print("\n--- STOCK FINAL ---")
+
+for produit, quantite in stock_riom.items():
+    print(f"{produit} : {quantite}")
+
+produit_max = max(stock_riom, key=stock_riom.get)
+
+print(f"\nProduit le plus stocké : {produit_max}")
+print(f"Quantité : {stock_riom[produit_max]}")
