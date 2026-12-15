@@ -72,3 +72,57 @@ if prix_saisi.strip():
     print(f"le prix saisi est {prix_saisi}")
 else:
     print(f"champs vide")
+
+# un champs rempli avec des espaces sera considérer comme une valeur, il est important de nettoyer avec strip()
+
+# application 6
+
+vente = {"id": "V053", "magasin": "Clermont", "produit": "Carottes", "quantite": "-5", "prix": "2.10"}
+magasins_valides = ["Clermont", "Riom", "Issoire"]
+
+
+def analyser_vente(vente):
+    identifiant = vente["id"]
+    magasin = vente["magasin"].strip().capitalize()
+    quantite = vente["quantite"].strip()
+    prix = vente["prix"].strip().replace(",", ".")
+
+    if not (identifiant.startswith("V") and len(identifiant) == 4):
+        return "identifiant invalide"
+
+    if magasin not in magasins_valides:
+        return "magasin inconnu"
+
+    if not quantite:
+        return "quantité vide"
+
+    quantite_nombre = int(quantite)
+    if quantite_nombre <= 0:
+        return "quantité négative ou nulle"
+
+    if not prix:
+        return "prix vide"
+
+    prix_nombre = float(prix)
+    if not 0.10 <= prix_nombre <= 100:
+        return "prix hors limites"
+
+    montant = quantite_nombre * prix_nombre
+    return f"Vente {identifiant} valide : montant {montant:.2f} €".replace(".", ",")
+
+
+ventes_test = [
+    {"id": "V053", "magasin": "Clermont", "produit": "Carottes", "quantite": "5", "prix": "2.10"},
+    {"id": "V053", "magasin": " Lyon ", "produit": "Carottes", "quantite": "5", "prix": "2.10"},
+    {"id": "V053", "magasin": "Clermont", "produit": "Carottes", "quantite": "  ", "prix": "2.10"},
+    {"id": "V053", "magasin": "Clermont", "produit": "Carottes", "quantite": "-5", "prix": "2.10"},
+    {"id": "V053", "magasin": "Clermont", "produit": "Carottes", "quantite": "5", "prix": "2,10"},
+    {"id": "V053", "magasin": "Clermont", "produit": "Carottes", "quantite": "5", "prix": "  "},
+]
+
+for vente in ventes_test:
+    resultat = analyser_vente(vente)
+    if resultat.startswith("Vente "):
+        print(resultat)
+    else:
+        print(f"Vente {vente['id']} rejetée : {resultat}")
