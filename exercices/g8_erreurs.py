@@ -133,4 +133,4 @@ print(f"CA des lignes valides {ca_total:.2f} €")
 print("Rejets : ")
 
 for id, raison in rejets:
-    print(f"-{id} : {raison}")
+    print(f"- {id} : {raison}")
