@@ -1,0 +1,18 @@
+Synthèse du catalogue au 17/12/2026
+
+Nombre de produits : 10
+Prix moyen : 3.88 €
+Prix médian : 3.35 €
+Produit le plus cher : Miel de montagne
+Produit le moins cher : Eau gazeuse
+
+Nombre de produits par catégorie
+
+Produits d'origine Auvergne
+- Pommes
+- Carottes
+- Lentilles vertes
+- Miel de montagne
+- Fromage de chèvre
+- Jus de pomme
+- Eau gazeuse
